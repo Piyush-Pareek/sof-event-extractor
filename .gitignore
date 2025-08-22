@@ -1,0 +1,35 @@
+# Python / Celery / AI Model
+__pycache__/
+*.pyc
+venv/
+.env
+*.spacy
+sof_ner_model/
+
+# Google OAuth credentials from the error message
+backend/token.pickle
+backend/client_secret.json
+
+# Other credentials you listed
+token.json
+credentials.json
+
+# Uploaded files (sensitive data)
+*.pdf
+*.docx
+
+# VS Code
+.vscode/
+
+# Frontend (React)
+frontend/node_modules/
+frontend/build/
+frontend/.pnp
+frontend/.pnp.js
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
